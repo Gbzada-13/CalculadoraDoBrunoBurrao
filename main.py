@@ -5,7 +5,7 @@ resultado = 0
 
 
 while operador != "+" and operador != "-" and operador != "*" and operador != "/"  :
-    operador = input("A operação nao exites. Digite novamente: ")
+    operador = input("A operação nao existe. Digite novamente: ")
     
 
 if operador == "+" :
